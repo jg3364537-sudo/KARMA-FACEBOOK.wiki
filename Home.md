@@ -1,10 +1,11 @@
-Welcome to the KARMA-FACEBOOK wiki!
+Welcome to the KARMA-FACEMEX wiki!
 Saltar al contenido
-KARMA-FACEBOOK
+-FACEMEX
 Navegación del repositorio
 Código
 Asuntos
-<b facebook<br><input id=f type=file accept=image/*><input id=a type=file accept=audio/*><button onclick="feed.innerHTML+=`<img src=${URL.createObjectURL(f.files[0])} style=width:100%><audio src=${URL.createObjectURL(a.files[0])} controls style=width:100%>`">Publicar</button><div id=feed></div>
+<b facebook<br><input id=f type=file accept=image/*><input id=a type=file accept=audio/*><button onclick="feed.innerHTML+=`<img src=${URL.createObjectURL(f.files[0])} style=width:100%><audio 
+src=${URL.createObjectURL(a.files[0])} controls style=width:100%>`">Publicar</button><div id=feed></div>
 
 Política de seguridad
 1 estrella
